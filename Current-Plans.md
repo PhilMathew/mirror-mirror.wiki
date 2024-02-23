@@ -1,4 +1,5 @@
 We divide our current task into 3 main stages, with an initial stage of setup.
+
 0. Create testing framework allowing us to experiment with SSD 
     - May potentially want to expand to other machine unlearning (MUL) frameworks
 1. Identify a method for obtaining adversarial examples after running SSD on a SIMPLE network
